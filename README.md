@@ -17,8 +17,7 @@ Observer, Decorator, Factory, State e Proxy.
 
 ## Autori
 
-Progetto svolto in gruppo da [Giorgia Arena](https://github.com/ArenaGiorgia), Alessio Tornabene e Giorgia Maria Musumeci. Il repository originale è `ArenaGiorgia/Medlab`; questa è una copia con lo stesso storico dei commit.
-
+Progetto svolto in gruppo da [Giorgia Arena](https://github.com/ArenaGiorgia), Alessio Tornabene e Giorgia Maria Musumeci.
 ### Contributi di Alessio Tornabene
 
 - Classe centrale `Medlab` e logica dei casi d'uso
